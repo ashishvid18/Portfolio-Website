@@ -1,6 +1,6 @@
 # Ashish Vidyarthi — AI Developer & Software Engineer
 
-Personal portfolio focused on freelance AI applications, automation, ML/NLP and full-stack software work.
+Personal portfolio focused on AI applications, automation, ML/NLP and full-stack software engineering.\n\n**Live portfolio:** [ashish-vidyarthi-portfolio.vercel.app](https://ashish-vidyarthi-portfolio.vercel.app/)
 
 ## What I build
 
