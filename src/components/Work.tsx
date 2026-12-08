@@ -19,29 +19,30 @@ const Work = () => {
         <div className="featured-copy">
           <div className="project-meta">
             <span>01 / FEATURED</span>
-            <span>AI APPLICATION</span>
+            <span>AI CAREER PLATFORM</span>
           </div>
-          <h2>VedaAI</h2>
-          <h3>AI-powered assessment evaluation workflow</h3>
+          <h2>JobPilot AI</h2>
+          <h3>AI-powered career assistant & job discovery platform</h3>
           <p>
-            A multi-stage AI application that processes question papers and
-            student answer sheets, extracts questions and responses, maps them,
-            evaluates answers and generates structured grading and teacher
-            feedback.
+            A full-stack career platform that combines conversational AI,
+            career-profile extraction, resume analysis and tailoring, job
+            discovery, job-match insights, saved jobs and application tracking.
+            It brings key parts of the job-search workflow into one workspace.
           </p>
 
           <div className="project-tags">
             <span>Next.js</span>
             <span>TypeScript</span>
+            <span>FastAPI</span>
             <span>Gemini</span>
-            <span>Zod</span>
-            <span>PDF.js</span>
+            <span>Supabase</span>
+            <span>Render</span>
             <span>Vercel</span>
           </div>
 
           <div className="project-actions">
             <a
-              href="https://vedaai-assessment-tau.vercel.app/"
+              href="https://jobpilot-ai-ashen.vercel.app/"
               target="_blank"
               rel="noreferrer"
               data-cursor="disable"
@@ -49,7 +50,7 @@ const Work = () => {
               Live demo <MdArrowOutward />
             </a>
             <a
-              href="https://github.com/ashishvid18/vedaai-assessment"
+              href="https://github.com/ashishvid18/jobpilot-ai"
               target="_blank"
               rel="noreferrer"
               data-cursor="disable"
@@ -65,43 +66,43 @@ const Work = () => {
               <span />
               <span />
               <span />
-              <b>VedaAI · Assessment workspace</b>
+              <b>JobPilot AI · Career workspace</b>
             </div>
             <div className="preview-body">
               <div className="preview-sidebar">
-                <strong>VedaAI</strong>
-                <small>AI Teacher's Toolkit</small>
-                <div>Home</div>
-                <div>My Classroom</div>
-                <div className="active">Exams</div>
-                <div>Assignments</div>
+                <strong>JobPilot</strong>
+                <small>Your career copilot</small>
+                <div>Dashboard</div>
+                <div className="active">Find Jobs</div>
+                <div>My Resume</div>
+                <div>Applications</div>
               </div>
               <div className="preview-main">
-                <small>EXAMS</small>
-                <h4>Assessment grading complete</h4>
+                <small>CAREER WORKSPACE</small>
+                <h4>Move your job search forward</h4>
                 <div className="preview-score">
                   <div>
-                    <strong>75.76%</strong>
-                    <span>25 / 33 marks</span>
+                    <strong>AI Career Match</strong>
+                    <span>Discover roles aligned with your profile</span>
                   </div>
-                  <div className="preview-status">AI evaluation</div>
+                  <div className="preview-status">AI powered</div>
                 </div>
                 <div className="preview-feedback">
-                  <span>AI FEEDBACK</span>
+                  <span>YOUR CAREER COPILOT</span>
                   <p>
-                    Strengths, areas to improve and recommendations generated
-                    from the completed grading results.
+                    Explore relevant opportunities, understand role fit and
+                    keep your applications organized in one place.
                   </p>
                 </div>
                 <div className="preview-rows">
-                  <div><span>01</span><b>Correct</b><strong>2 / 2</strong></div>
-                  <div><span>02</span><b>Correct</b><strong>3 / 3</strong></div>
-                  <div><span>03</span><b>Unanswered</b><strong>0 / 2</strong></div>
+                  <div><span>01</span><b>Job discovery</b><strong>Explore</strong></div>
+                  <div><span>02</span><b>Resume insights</b><strong>Improve</strong></div>
+                  <div><span>03</span><b>Application tracker</b><strong>Track</strong></div>
                 </div>
               </div>
             </div>
           </div>
-          <div className="preview-caption">End-to-end AI workflow</div>
+          <div className="preview-caption">Live full-stack AI application</div>
         </div>
       </article>
 
@@ -138,6 +139,22 @@ const Work = () => {
             <div className="project-tags"><span>DistilBERT</span><span>PyTorch</span><span>Hugging Face</span></div>
             <a href="https://github.com/ashishvid18/news-category-classification-transformer" target="_blank" rel="noreferrer" data-cursor="disable">
               View project <MdArrowOutward />
+            </a>
+          </div>
+        </article>
+
+        <article className="secondary-project">
+          <div className="secondary-copy">
+            <div className="project-meta"><span>04</span><span>AI APPLICATION</span></div>
+            <h3>VedaAI</h3>
+            <p>
+              A multi-stage assessment workflow that extracts questions and
+              handwritten answers, maps responses, evaluates submissions and
+              generates structured grading feedback.
+            </p>
+            <div className="project-tags"><span>Next.js</span><span>TypeScript</span><span>Gemini</span><span>Zod</span><span>PDF.js</span></div>
+            <a href="https://vedaai-assessment-tau.vercel.app/" target="_blank" rel="noreferrer" data-cursor="disable">
+              Live demo <MdArrowOutward />
             </a>
           </div>
         </article>
